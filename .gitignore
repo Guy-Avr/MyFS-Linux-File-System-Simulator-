@@ -1,0 +1,19 @@
+# Build directories
+/build/
+/cmake-build-debug/
+
+# IDE files
+/.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Executables
+*.exe
+*.out
+*.o
+
+# Temporary files
+*~
+*.log
